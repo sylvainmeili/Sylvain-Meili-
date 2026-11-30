@@ -311,7 +311,7 @@ Moins de 10 lignes, 9.
 **Mes symboles**  
 **Song huizong**  
 90 paréidolies : Jeu de 56 cartes paréidolies de Sylvain Meili, Jeu de parcours des paréidolies.  
-**1121 proverbes** : Montagne de 1112 proverbes, Proverbes et numéros, 1121 proverbes, Proverbes bonus, Proverbe spéciale avant chaque poème, Politesse. 
+**1121 proverbes** : Montagne de 1112 proverbes, Proverbes et numéros, 1121 proverbes, Proverbes bonus, Proverbe spéciale avant chaque poème, Politesse.  
 **Le Meilisme**  
 **75 poèmes codés** : 30 types de poèmes dont 14 inventions, 23 poèmes sacrés, 10 poèmes ultimes, poèmes chansons, Poèmes 17 à 23, Le jardin parfait ne peut se séparer de sa montagne, Divin Japon, Divin Vietnam, Métaphore du cycle de la vie, Divine Chine, Divine France, Le dragon Chinois, 2024 : l’année du dragon Chinois de bois, 5 pays, 8 dragons, Dessins, Musique, Clip vidéo…  
 **Les 59 holorimes du ninja** (poèmes)  
@@ -7269,7 +7269,7 @@ Symphony No. 7: II. Allegretto 1811-1810.
 Bagatelle No. 25 "Für Elise" 1810.  
 Symphony No. 5 in C minor, Op.67 (fate) : Allegro con brio 1804-1812.  
 Symphony No. 9 in D Minor, Op. 125 "Choral": IV. Presto (Excerpt: Ode to Joy) 1802-1804.  
-<ins>Niccolo paganini<ins> : Italie, 27/10/1782-27/05/1840.  
+<ins>Niccolo paganini</ins> : Italie, 27/10/1782-27/05/1840.  
 24th caprice 1805-1809.  
 La campanella.  
 <ins>Gioacchino Rossini</ins> : Italie, 29/02/1792-13/11/1868.  
