@@ -3363,7 +3363,7 @@ Donc 2 options : perde son individualité en fusionnant avec la source ou garder
 819  
 **Le syndrome des « imbéciles » heureux**   
 Ce terme est une exagération, cela signifie pas être imbécile en tant que personne mais imbécile sur certains aspects ou sujets, voici ci-dessous un certain nombre de propos de ceux qui se contente du rien, ou font des phrases trop courtes, ce qui fait qu’elles deviennent plus fausses et manichéennes, qui trouvent une excuse à tout, répètent comme des perroquets ou des  « mougeons/moujoncs », je corrige ces propos rapidement au plus simple selon mon avis, certaines phrases ne font pas forcément imbécile heureux, voici la collection de phrases.  
-<ins>« Tout est parfait/ tout est juste/ tout va toujours bien. »<ins>  
+<ins>« Tout est parfait/ tout est juste/ tout va toujours bien. »</ins>  
 J’ordonne que tout est juste.  
 Ou alors le dire pour attirer le juste car le verbe est créateur mais ça veut pas dire que tout est juste.  
 Les premiers créateurs de l’univers, arrêter de croire que votre système est parfait dès le premier univers créé, c’est ridicule.  
